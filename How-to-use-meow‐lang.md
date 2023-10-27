@@ -12,3 +12,23 @@ meow-lang is dynamic typed language meaning the data type of a variable can be c
 Since meow-lang is very new it can only support 2 data types <br>
 1 - string examples - `"this is a string with double quotes" in meow-lang from string to char they have to be inside "double quotes"` <br>
 2 - int examples `1,2,3,028304802380482034 -3 +2 and so on` <br>
+# cool now let's use them
+`x = "hello";` <br>
+`y = "world";` <br>
+`show x y;` <br>
+Run the program it should give us `helloworld`.
+# you can also perform maths
+`y = 1 * 2 + 3 / 8;` <br>
+`x = y + 1;` <br>
+You can see that after performing the above steps the contents of `x and y` was change they are int now not string <br>
+
+# if n else <br>
+`if x == 5:` <br>
+    `show "x is 5";` <br>
+`fi;` <br>
+
+`else:` <br>
+   `show "x is not 5";` <br>
+`el;` <br>
+
+every if has be ended with `fi;` and every else has to be ended with `el;` <br>
