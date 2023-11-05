@@ -1,5 +1,9 @@
 Now that your have installed meow-lang let's use it.
 
+# video tutorial (They are cringe)
+This video will show you how to use meowlang <br>
+[How to use meowlang](https://www.youtube.com/watch?v=c-9On7MqDyU)
+
 # Hello World
 Let's start by writing a basic hello world program. Open the .meow file and write this in it.<br>
 `show "hello world";` <br>
