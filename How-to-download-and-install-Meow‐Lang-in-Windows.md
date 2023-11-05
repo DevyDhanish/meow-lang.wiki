@@ -1,7 +1,7 @@
 # How to Download and Install Meow-Lang on Windows
 This guide will walk you through the process of downloading and installing Meow-Lang on a Windows computer.<br> 
-# Video tutorial
-if you would like to follow video tutorial you can check out this video (They are pretty cringe so beaware)<br>
+# Video tutorial (They are pretty cringe so beaware)
+if you would like to follow video tutorial you can check out this video <br>
 [How to install meow-lang on window](https://www.youtube.com/watch?v=gIRsQ_F1hcs)<br>
 [How to install meow-lang on linux](https://www.youtube.com/watch?v=9tlf9ZJQAQA)<br>
 ## Step 1: Go to the Release Channel
